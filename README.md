@@ -8,11 +8,11 @@
   <img src="https://img.shields.io/badge/License-Apache%202.0-1e2430?style=flat-square" />
   <img src="https://img.shields.io/badge/Hardware-Tesla%20T4-1e2430?style=flat-square" />
   <img src="https://img.shields.io/badge/Languages-15%20Active-1e2430?style=flat-square" />
+  <a href="https://instagram.com/rezucai"><img src="https://img.shields.io/badge/Instagram-@rezucai-1e2430?style=flat-square&logo=instagram&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <b>Cruor 1.0</b> is an Apache 2.0 open-weight multilingual text-to-speech model built by <b>Rezuca</b>
-  <a href="https://instagram.com/rezucai"><img src="https://img.shields.io/badge/Instagram-@rezucai-1e2430?style=flat-square&logo=instagram&logoColor=white" align="absmiddle" /></a>.<br/>
+  <b>Cruor 1.0</b> is an Apache 2.0 open-weight multilingual text-to-speech model built by <b>Rezuca</b>.<br/>
   Fine-tuned on a single <b>Tesla T4</b> from <b>Qwen3-TTS-12Hz-1.7B-Base</b>, pairing 10 built-in languages with balanced Indic and Arabic voice synthesis.
 </p>
 
@@ -20,9 +20,11 @@
 
 All samples below were generated directly by **Cruor 1.0** using recommended decoding (`temperature=0.4`, `top_p=0.85`, `repetition_penalty=1.05`, `subtalker_temperature=0.4`).
 
-| Hindi — `24 kHz` | Arabic — `24 kHz` |
+| Hindi (`24 kHz`) | Arabic (`24 kHz`) |
 | :---: | :---: |
-| [Play samples/hindi.mp3](samples/hindi.mp3) | [Play samples/arabic.mp3](samples/arabic.mp3) |
+| [Listen — hindi.mp3](https://huggingface.co/rezuca/cruor-1.0/resolve/main/samples/hindi.mp3) | [Listen — arabic.mp3](https://huggingface.co/rezuca/cruor-1.0/resolve/main/samples/arabic.mp3) |
+
+<p align="center"><sub>GitHub does not render inline audio players — tap a link above or play live on <a href="https://huggingface.co/rezuca/cruor-1.0">rezuca/cruor-1.0</a>.</sub></p>
 
 ## Model Overview
 
